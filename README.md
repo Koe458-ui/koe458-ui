@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="mikucolourful.svg" width="100%" alt="Logo">
+  <img src="./mikucolourful.svg" width="100%" alt="Logo" />
 </p>
 
 <h1 align="center">About Me</h1>
@@ -12,11 +12,11 @@
 
 <p align="center">
   Hello, I'm Koe (real name Anish Dutta) from Northeast Assam, India.<br>
-  I'm currently working on OredLab, an AI project built from scratch and trained by me and my friends.
-  I'm currently pursuing an MSc in Microelectronics and Advanced Communication.
-  I'm learning HTML, CSS, Python, and Machine Learning.
-  My interests include Machine Learning, Astronomy, Processor Design, and cars.
-  And uhmm IDK nothing really interesting about me
+  I'm currently working on OredLab, an AI project built from scratch and trained by me and my friends.<br>
+  I'm currently pursuing an MSc in Microelectronics and Advanced Communication.<br>
+  I'm learning HTML, CSS, Python, and Machine Learning.<br>
+  My interests include Machine Learning, Astronomy, Processor Design, and cars.<br>
+  And uhmm IDK nothing really interesting about me.
 </p>
 
 <h1 align="center">Tech Stack</h1>
@@ -33,7 +33,9 @@
 <h1 align="center">Projects</h1>
 
 <p align="center">
-  <img src="oredlab-banner.svg" width="100%" alt="OredLab" />
+  <a href="https://oredlab.com">
+    <img src="./oredlab-banner.svg" width="100%" alt="OredLab" />
+  </a>
 </p>
 
 <div align="center">
@@ -60,12 +62,12 @@
     <td align="center">Currently in training, checkpoints shared when stable</td>
   </tr>
   <tr>
-    <td align="center">🔓 <b>Open development</b></td>
-    <td align="center">Public repo and an open roadmap</td>
+    <td align="center">🔐 <b>Active development</b></td>
+    <td align="center">Currently under private development</td>
   </tr>
   <tr>
     <td align="center">🔒 <b>Privacy and independence</b></td>
-    <td align="center">Your prompts stay on your machine, no accounts or API keys</td>
+    <td align="center">Local inference keeps your prompts on your machine</td>
   </tr>
 </table>
 
@@ -73,8 +75,8 @@
 
 <p align="center">
   <a href="https://oredlab.com">Website</a> ·
-  <a href="https://github.com/Koe458-ui/oredlab">Repository</a> ·
-  <a href="https://github.com/Koe458-ui/oredlab/issues">Contribute</a>
+  <a href="https://github.com/Koe458-ui/oredlab">Private Repository</a> ·
+  <a href="https://x.com/koe_exe">Contact to Contribute</a>
 </p>
 
 <h1 align="center">GitHub Stats</h1>
@@ -87,16 +89,34 @@
 <h1 align="center">Contribution Streak</h1>
 
 <p align="center">
-  <img src="./profile/streak.svg" alt="GitHub Streak">
+  <a href="https://github.com/Koe458-ui">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Koe458-ui&amp;theme=github-dark-blue&amp;hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Koe458-ui&amp;theme=default&amp;hide_border=true" />
+      <img src="https://streak-stats.demolab.com/?user=Koe458-ui&amp;theme=default&amp;hide_border=true" width="80%" alt="GitHub Contribution Streak" />
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">Contribution Activity</h1>
+
+<p align="center">
+  <a href="https://github.com/Koe458-ui">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Koe458-ui&amp;theme=github-dark&amp;hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Koe458-ui&amp;theme=github-light&amp;hide_border=true" />
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Koe458-ui&amp;theme=github-light&amp;hide_border=true" width="100%" alt="GitHub Contribution Activity" />
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Contribution Snake</h1>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Koe458-ui/koe458-ui/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Koe458-ui/koe458-ui/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Koe458-ui/koe458-ui/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Koe458-ui/koe458-ui/refs/heads/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Koe458-ui/koe458-ui/refs/heads/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Koe458-ui/koe458-ui/refs/heads/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake" />
   </picture>
 </p>
 
@@ -107,10 +127,10 @@
     <img src="https://img.shields.io/badge/OredLab-Website-2563EB?style=for-the-badge" alt="OredLab Website" />
   </a>
   <a href="https://x.com/koe_exe">
-    <img src="https://img.shields.io/badge/X-Website-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Website" />
+    <img src="https://img.shields.io/badge/X-Profile-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Profile" />
   </a>
-  <a href="https://open.spotify.com/user/31xnr6pppf2mamqynntddsm5jhdu?si=91BRqG1rSoO1Y4t7djOybg&utm_source=copy-link">
-    <img src="https://img.shields.io/badge/Spotify-Website-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Website" />
+  <a href="https://open.spotify.com/user/31xnr6pppf2mamqynntddsm5jhdu">
+    <img src="https://img.shields.io/badge/Spotify-Profile-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Profile" />
   </a>
   <a href="https://steamcommunity.com/my/">
     <img src="https://img.shields.io/badge/Steam-Website-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Website" />
@@ -120,10 +140,11 @@
 <h1 align="center">Outro</h1>
 
 <p align="center">
-  <img src="fireforce.svg" width="100%" alt="Logo">
+  <img src="./fireforce.svg" width="100%" alt="Fire Force" />
 </p>
+
 <p align="center">
-  <img src="guts.svg" width="100%" alt="Logo">
+  <img src="./guts.svg" width="100%" alt="Guts" />
 </p>
 
 <p align="center">
